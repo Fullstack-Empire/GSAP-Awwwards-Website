@@ -16,7 +16,7 @@ const FooterSection = () => {
       <div className="2xl:h-[110dvh] relative md:pt-[20vh] pt-[10vh]">
         <div className="overflow-hidden z-10">
           <h1 className="general-title text-center text-milk py-5">
-            #CHUGRESPONSIBLY
+            #EATREAL
           </h1>
         </div>
 
@@ -48,49 +48,48 @@ const FooterSection = () => {
         </div>
 
         <div className="mt-40 md:px-10 px-5 flex gap-10 md:flex-row flex-col justify-between text-milk font-paragraph md:text-lg font-medium">
-          <div className="flex items-center md:gap-16 gap-5">
+          <div className="flex md:gap-16 gap-5 md:flex-row flex-col">
             <div>
-              <p>SPYLT Flavors</p>
+              <p>NutriDry Varieties</p>
             </div>
             <div>
-              <p>Chug Club</p>
-              <p>Student Marketing</p>
-              <p>Dairy Dealers</p>
+              <p>Farmers Program</p>
+              <p>Bulk Orders</p>
+              <p>Nutrition Info</p>
             </div>
             <div>
               <p>Company</p>
-              <p>Contacts</p>
-              <p>Tasty Talk</p>
+              <p>Contact</p>
+              <p>Our Mission</p>
             </div>
           </div>
 
-          <div className="md:max-w-lg">
+          <div className="flex-1 md:max-w-lg">
             <p>
-              Get Exclusive Early Access and Stay Informed About Product
-              Updates, Events, and More!
+              Get updates on new fruit varieties, farmer stories, and 
+              exclusive access to seasonal harvests.
             </p>
             <div className="flex justify-between items-center border-b border-[#D9D9D9] py-5 md:mt-10">
               {/* The input field and arrow icon for newsletter signup. */}{" "}
               {/* A
           border at the bottom for a clean, modern look. */}
-              <input
+              {/* <input
                 type="email"
                 placeholder="Enter your email"
-                className="w-full placeholder:font-sans placeholder:text-[#999999]"
+                className="w-full placeholder:font-sans placeholder:text-[#999999] bg-transparent outline-none"
               />
-              <img src="/images/arrow.svg" alt="arrow" />
+              <img src="/images/arrow.svg" alt="arrow" /> */}
             </div>
           </div>
         </div>
 
-        <div className="copyright-box">
-          {/* The final row with copyright and legal links. */}
-          <p>Copyright © 2025 Spylt - All Rights Reserved</p>
+        {/* <div className="copyright-box flex md:flex-row flex-col items-center justify-between gap-4 mt-20 px-5 md:px-10">
+          <p>Copyright © 2025 NutriDry - All Rights Reserved</p>
           <div className="flex items-center gap-7">
             <p>Privacy Policy</p>
-            <p>Terms of Sеrvice</p>
+            <p>Terms of Service</p>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );
