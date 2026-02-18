@@ -18,7 +18,7 @@ const HeroSection = () => {
     });
 
     const tl = gsap.timeline({
-      delay: 1,
+      delay: 1.5,
     });
 
     tl.to(".hero-content", {
@@ -33,16 +33,16 @@ const HeroSection = () => {
           clipPath: "polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)",
           ease: "circ.out",
         },
-        "-=0.5"
+        "-=0.3"
       )
       .from(
         titleSplit.chars,
         {
           yPercent: 200,
-          stagger: 0.02,
+          stagger: 0.05,
           ease: "power2.out",
         },
-        "-=0.5"
+        "-=0.3"
       );
 
     const heroTl = gsap.timeline({
@@ -79,7 +79,7 @@ const HeroSection = () => {
           </>
         ) : (
           <video
-            src="/videos/hero-bg.mp4"
+            src="/videos/hero.mp4"
             autoPlay
             muted
             playsInline
@@ -87,27 +87,22 @@ const HeroSection = () => {
           />
         )}
         <div className="hero-content opacity-0">
-          <div className="overflow-hidden">
-            <h1 className="hero-title">Freaking Delicious</h1>
+          <div className="overflow-hidden mb-4">
+            <h1 className="hero-title">NutriDry</h1>
           </div>
           <div
             style={{
               clipPath: "polygon(50% 0, 50% 0, 50% 100%, 50% 100%)",
             }}
-            className="hero-text-scroll"
+            className="hero-text-scroll mb-20"
           >
             <div className="hero-subtitle">
-              <h1>Protein + Caffine </h1>
+              <h1>Tamil Nadu's surplus,<br className="hidden md:block" /> precisely preserved</h1>
             </div>
           </div>
 
-          <h2>
-            Live life to the fullest  with SPYLT: Shatter boredom and embrace
-            your inner kid with every deliciously smooth chug.
-          </h2>
-
-          <div className="hero-button">
-            <p>Chug a SPYLT</p>
+          <div className="hero-button -mt-4">
+            <p>Experience Real Nutrition</p>
           </div>
         </div>
       </div>
